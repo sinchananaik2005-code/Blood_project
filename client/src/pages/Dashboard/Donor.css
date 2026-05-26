@@ -1,0 +1,102 @@
+/* ===== PAGE ===== */
+
+.donor-page {
+  padding: 20px;
+  background: #f4f7fb;
+  min-height: 100vh;
+}
+
+/* ===== HEADER ===== */
+
+.donor-header {
+  background: linear-gradient(135deg, #b30000, #ff4d4d);
+  color: white;
+  padding: 25px 30px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.donor-header h1 {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.donor-header p {
+  margin-top: 8px;
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+.donor-icon {
+  font-size: 55px;
+  background: hwb(0 91% 4% / 0.2);
+  padding: 18px;
+  border-radius: 50%;
+}
+
+/* ===== CARD ===== */
+
+.donor-card {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== TABLE ===== */
+
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.custom-table thead {
+  background: linear-gradient(90deg, #b30000, #ff4d4d);
+  color: white;
+}
+
+.custom-table th {
+  padding: 18px;
+  text-align: left;
+  font-size: 16px;
+}
+
+.custom-table td {
+  padding: 18px;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+}
+
+.custom-table tbody tr {
+  transition: 0.3s;
+}
+
+.custom-table tbody tr:hover {
+  background: #fff5f5;
+  transform: scale(1.01);
+}
+
+/* ===== RESPONSIVE ===== */
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+@media (max-width: 768px) {
+  .donor-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .donor-header h1 {
+    font-size: 28px;
+  }
+}
